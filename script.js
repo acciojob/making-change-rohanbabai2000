@@ -20,7 +20,7 @@ const makeChange = (c) => {
   }
 
   return change;
-}
+
 };
 
 // Do not the change the code below
